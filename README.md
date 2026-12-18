@@ -2,7 +2,7 @@
 
 A hands-on QA engineering learning experiment exploring how **calibrated multimodal decision models** (`gemini-decision-2` via the Gemini Decisions API) can triage noisy Playwright CI failures faster, cheaper, and more safely than log-only heuristics or free-form LLM text generation.
 
-<!-- Tip: Drag and drop your recorded demo.mp4 here on GitHub to embed an auto-playing video preview -->
+> **Demo Video:** [Watch the 15-second walkthrough (`demo.mp4`)](./demo.mp4)
 
 ---
 

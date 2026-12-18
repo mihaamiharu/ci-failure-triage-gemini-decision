@@ -1,0 +1,4202 @@
+[
+  {
+    "id": "CI-001",
+    "index": 0,
+    "latencyMs": 1166,
+    "inputTokens": 971,
+    "estimatedCostUsd": 0.0000971,
+    "rootCause": {
+      "choice": "selector_drift",
+      "confidence": 0.9917849161106529,
+      "probabilities": {
+        "product_bug": 0.002658268419327717,
+        "selector_drift": 0.9917849161106529,
+        "test_data": 0.0025047968287726344,
+        "infra_flake": 0.003052018641246908
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.012888983139853188,
+      "confidence": 0.9871110168601468
+    },
+    "visibleCrash": {
+      "noul": 0.00433889465575543,
+      "confidence": 0.9956611053442447
+    },
+    "severity": {
+      "score": 1.00432270905987,
+      "confidence": 0.9607492092082986,
+      "probabilities": {
+        "0": 0.025228710234830726,
+        "1": 0.9485548131632978,
+        "2": 0.022881533909042184,
+        "3": 0.0033349426928293287
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-002",
+    "index": 1,
+    "latencyMs": 1155,
+    "inputTokens": 992,
+    "estimatedCostUsd": 0.00009920000000000001,
+    "rootCause": {
+      "choice": "selector_drift",
+      "confidence": 0.9831915739580017,
+      "probabilities": {
+        "infra_flake": 0.006230413815092059,
+        "selector_drift": 0.9831915739580017,
+        "product_bug": 0.005658656505151427,
+        "test_data": 0.00491935572175483
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.0353505856532073,
+      "confidence": 0.9646494143467926
+    },
+    "visibleCrash": {
+      "noul": 0.00487821052626342,
+      "confidence": 0.9951217894737366
+    },
+    "severity": {
+      "score": 1.0880767026396803,
+      "confidence": 0.821433191934666,
+      "probabilities": {
+        "0": 0.05472312165882128,
+        "1": 0.8445156329320793,
+        "2": 0.058722666519697174,
+        "3": 0.04203857888940219
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-003",
+    "index": 2,
+    "latencyMs": 1030,
+    "inputTokens": 995,
+    "estimatedCostUsd": 0.0000995,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9889346085293619,
+      "probabilities": {
+        "selector_drift": 0.0024530778394732914,
+        "test_data": 0.0026910153350515097,
+        "infra_flake": 0.9889346085293619,
+        "product_bug": 0.005921298296113349
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9655784762793425,
+      "confidence": 0.9655784762793425
+    },
+    "visibleCrash": {
+      "noul": 0.1064818965292086,
+      "confidence": 0.8935181034707915
+    },
+    "severity": {
+      "score": 0.1255229222232593,
+      "confidence": 0.8462049230271929,
+      "probabilities": {
+        "0": 0.9189262461914848,
+        "1": 0.04613172307290337,
+        "2": 0.02543489305647931,
+        "3": 0.009507137679132442
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-004",
+    "index": 3,
+    "latencyMs": 1117,
+    "inputTokens": 973,
+    "estimatedCostUsd": 0.00009730000000000001,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9863880173142202,
+      "probabilities": {
+        "product_bug": 0.0057266019541761404,
+        "infra_flake": 0.9863880173142202,
+        "test_data": 0.004896914431026538,
+        "selector_drift": 0.0029884663005771608
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.7683134637760713,
+      "confidence": 0.7683134637760713
+    },
+    "visibleCrash": {
+      "noul": 0.02950129545057964,
+      "confidence": 0.9704987045494204
+    },
+    "severity": {
+      "score": 0.1255853516552045,
+      "confidence": 0.8476984266313909,
+      "probabilities": {
+        "0": 0.9095501865541264,
+        "1": 0.06189224527097507,
+        "2": 0.021979598140465847,
+        "3": 0.006577970034432579
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-005",
+    "index": 4,
+    "latencyMs": 887,
+    "inputTokens": 995,
+    "estimatedCostUsd": 0.0000995,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9886930306166306,
+      "probabilities": {
+        "product_bug": 0.006031973140610215,
+        "test_data": 0.0027995691638853628,
+        "infra_flake": 0.9886930306166306,
+        "selector_drift": 0.0024754270788737882
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9628884772233754,
+      "confidence": 0.9628884772233754
+    },
+    "visibleCrash": {
+      "noul": 0.0806553902884017,
+      "confidence": 0.9193446097115984
+    },
+    "severity": {
+      "score": 0.14106954395643956,
+      "confidence": 0.8294875886151392,
+      "probabilities": {
+        "0": 0.9065337914336394,
+        "1": 0.055197537405779616,
+        "2": 0.02893400693108266,
+        "3": 0.009334664229498213
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-006",
+    "index": 5,
+    "latencyMs": 1208,
+    "inputTokens": 963,
+    "estimatedCostUsd": 0.00009630000000000001,
+    "rootCause": {
+      "choice": "selector_drift",
+      "confidence": 0.983724344868177,
+      "probabilities": {
+        "product_bug": 0.0054539299902241585,
+        "infra_flake": 0.005842302462240755,
+        "selector_drift": 0.983724344868177,
+        "test_data": 0.00497942267935834
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.02490794596116211,
+      "confidence": 0.9750920540388379
+    },
+    "visibleCrash": {
+      "noul": 0.005281683392103402,
+      "confidence": 0.9947183166078967
+    },
+    "severity": {
+      "score": 1.0240996507617277,
+      "confidence": 0.9246256057406573,
+      "probabilities": {
+        "0": 0.03365000238663795,
+        "1": 0.9157742666241651,
+        "2": 0.04340180883002777,
+        "3": 0.007173922159169019
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-007",
+    "index": 6,
+    "latencyMs": 1103,
+    "inputTokens": 993,
+    "estimatedCostUsd": 0.0000993,
+    "rootCause": {
+      "choice": "selector_drift",
+      "confidence": 0.9852126947578506,
+      "probabilities": {
+        "product_bug": 0.004895081806313452,
+        "infra_flake": 0.005434673632257174,
+        "test_data": 0.004457549803578921,
+        "selector_drift": 0.9852126947578506
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.02618682415367536,
+      "confidence": 0.9738131758463247
+    },
+    "visibleCrash": {
+      "noul": 0.0043290022123725035,
+      "confidence": 0.9956709977876275
+    },
+    "severity": {
+      "score": 1.0467030370667858,
+      "confidence": 0.8795988543854407,
+      "probabilities": {
+        "0": 0.046835597995867166,
+        "1": 0.8838375218891754,
+        "2": 0.04511512516726199,
+        "3": 0.02421175494769542
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-008",
+    "index": 7,
+    "latencyMs": 1112,
+    "inputTokens": 980,
+    "estimatedCostUsd": 0.000098,
+    "rootCause": {
+      "choice": "test_data",
+      "confidence": 0.9850814320350848,
+      "probabilities": {
+        "infra_flake": 0.005750035087650348,
+        "product_bug": 0.005355248519943356,
+        "test_data": 0.9850814320350848,
+        "selector_drift": 0.0038132843573213783
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.05279370173121836,
+      "confidence": 0.9472062982687817
+    },
+    "visibleCrash": {
+      "noul": 0.008123124723763298,
+      "confidence": 0.9918768752762367
+    },
+    "severity": {
+      "score": 0.8998802295728956,
+      "confidence": 0.8325717435308518,
+      "probabilities": {
+        "0": 0.13954211707869177,
+        "1": 0.828038419969842,
+        "2": 0.025416579251344825,
+        "3": 0.007002883700121337
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-009",
+    "index": 8,
+    "latencyMs": 1266,
+    "inputTokens": 1009,
+    "estimatedCostUsd": 0.0001009,
+    "rootCause": {
+      "choice": "product_bug",
+      "confidence": 0.9827758857113261,
+      "probabilities": {
+        "test_data": 0.007490732511362553,
+        "selector_drift": 0.0041407855840287265,
+        "product_bug": 0.9827758857113261,
+        "infra_flake": 0.005592596193282558
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.00728526976552418,
+      "confidence": 0.9927147302344759
+    },
+    "visibleCrash": {
+      "noul": 0.9946703510091918,
+      "confidence": 0.9946703510091918
+    },
+    "severity": {
+      "score": 2.850179146733204,
+      "confidence": 0.8256725856026652,
+      "probabilities": {
+        "0": 0.004491495539698459,
+        "1": 0.013517185173056393,
+        "2": 0.10931199630158794,
+        "3": 0.8726793229856572
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-010",
+    "index": 9,
+    "latencyMs": 982,
+    "inputTokens": 971,
+    "estimatedCostUsd": 0.0000971,
+    "rootCause": {
+      "choice": "selector_drift",
+      "confidence": 0.9914588480813753,
+      "probabilities": {
+        "test_data": 0.0025973717830615607,
+        "selector_drift": 0.9914588480813753,
+        "infra_flake": 0.0031955958481299394,
+        "product_bug": 0.0027481842874331956
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.013410276362587173,
+      "confidence": 0.9865897236374129
+    },
+    "visibleCrash": {
+      "noul": 0.003954629011960606,
+      "confidence": 0.9960453709880395
+    },
+    "severity": {
+      "score": 1.008614434392272,
+      "confidence": 0.9568845054164796,
+      "probabilities": {
+        "0": 0.02397552766435489,
+        "1": 0.9466155631199713,
+        "2": 0.02622785637472043,
+        "3": 0.003181052840953328
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-011",
+    "index": 10,
+    "latencyMs": 1011,
+    "inputTokens": 997,
+    "estimatedCostUsd": 0.00009970000000000001,
+    "rootCause": {
+      "choice": "product_bug",
+      "confidence": 0.9791074300838611,
+      "probabilities": {
+        "test_data": 0.007100110231488762,
+        "selector_drift": 0.003694930179811577,
+        "product_bug": 0.9791074300838611,
+        "infra_flake": 0.010097529504838618
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.009881238168765785,
+      "confidence": 0.9901187618312342
+    },
+    "visibleCrash": {
+      "noul": 0.99304843779966,
+      "confidence": 0.99304843779966
+    },
+    "severity": {
+      "score": 2.8860115193199625,
+      "confidence": 0.8621453565841228,
+      "probabilities": {
+        "0": 0.0055502729383472725,
+        "1": 0.009918030696308791,
+        "2": 0.07750160047237803,
+        "3": 0.907030095892966
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-012",
+    "index": 11,
+    "latencyMs": 917,
+    "inputTokens": 961,
+    "estimatedCostUsd": 0.0000961,
+    "rootCause": {
+      "choice": "product_bug",
+      "confidence": 0.8014494810554045,
+      "probabilities": {
+        "selector_drift": 0.014977862632288742,
+        "product_bug": 0.8014494810554045,
+        "infra_flake": 0.022141414587654406,
+        "test_data": 0.1614312417246524
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.01802350994941815,
+      "confidence": 0.981976490050582
+    },
+    "visibleCrash": {
+      "noul": 0.011676114369701271,
+      "confidence": 0.9883238856302988
+    },
+    "severity": {
+      "score": 2.497194647707772,
+      "confidence": 0.5582221206555973,
+      "probabilities": {
+        "0": 0.011140741967603304,
+        "1": 0.1394934039790938,
+        "2": 0.19039631843123037,
+        "3": 0.6589695356220725
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-013",
+    "index": 12,
+    "latencyMs": 983,
+    "inputTokens": 973,
+    "estimatedCostUsd": 0.00009730000000000001,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9852705857377922,
+      "probabilities": {
+        "infra_flake": 0.9852705857377922,
+        "product_bug": 0.00616333159336023,
+        "selector_drift": 0.003184050541015274,
+        "test_data": 0.005382032127832143
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.7985355868778874,
+      "confidence": 0.7985355868778874
+    },
+    "visibleCrash": {
+      "noul": 0.030529816315889517,
+      "confidence": 0.9694701836841105
+    },
+    "severity": {
+      "score": 0.13332810203224185,
+      "confidence": 0.8395273703737697,
+      "probabilities": {
+        "0": 0.9026939586267282,
+        "1": 0.06770605354904614,
+        "2": 0.02317791498948144,
+        "3": 0.006422072834744276
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-014",
+    "index": 13,
+    "latencyMs": 1148,
+    "inputTokens": 980,
+    "estimatedCostUsd": 0.000098,
+    "rootCause": {
+      "choice": "product_bug",
+      "confidence": 0.9760601499288015,
+      "probabilities": {
+        "infra_flake": 0.00808980820349054,
+        "test_data": 0.010760596313260403,
+        "product_bug": 0.9760601499288015,
+        "selector_drift": 0.005089445554447626
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.010595814469545833,
+      "confidence": 0.9894041855304543
+    },
+    "visibleCrash": {
+      "noul": 0.9919825940885758,
+      "confidence": 0.9919825940885758
+    },
+    "severity": {
+      "score": 2.7809833872656924,
+      "confidence": 0.7605700089711261,
+      "probabilities": {
+        "0": 0.004728716096665019,
+        "1": 0.029462707628658286,
+        "2": 0.1459050491869958,
+        "3": 0.8199035270876809
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-015",
+    "index": 14,
+    "latencyMs": 1148,
+    "inputTokens": 962,
+    "estimatedCostUsd": 0.00009620000000000001,
+    "rootCause": {
+      "choice": "product_bug",
+      "confidence": 0.9232753740892304,
+      "probabilities": {
+        "test_data": 0.05894775718288925,
+        "infra_flake": 0.011406722977644583,
+        "product_bug": 0.9232753740892304,
+        "selector_drift": 0.006370145750235535
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.008999383780305526,
+      "confidence": 0.9910006162196945
+    },
+    "visibleCrash": {
+      "noul": 0.991689803457805,
+      "confidence": 0.991689803457805
+    },
+    "severity": {
+      "score": 2.670133554223506,
+      "confidence": 0.6938866044925807,
+      "probabilities": {
+        "0": 0.004715968098076728,
+        "1": 0.016428447642544333,
+        "2": 0.282861646197175,
+        "3": 0.6959939380622039
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-016",
+    "index": 15,
+    "latencyMs": 1277,
+    "inputTokens": 995,
+    "estimatedCostUsd": 0.0000995,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9877737981281589,
+      "probabilities": {
+        "selector_drift": 0.0028304051173494217,
+        "product_bug": 0.006440101710954718,
+        "test_data": 0.002955695043536859,
+        "infra_flake": 0.9877737981281589
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9404027824183394,
+      "confidence": 0.9404027824183394
+    },
+    "visibleCrash": {
+      "noul": 0.07751588339994007,
+      "confidence": 0.92248411660006
+    },
+    "severity": {
+      "score": 0.15083356040602644,
+      "confidence": 0.8185628354397477,
+      "probabilities": {
+        "0": 0.9021723882528756,
+        "1": 0.05592692372327872,
+        "2": 0.03079542738878946,
+        "3": 0.011105260635056265
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-017",
+    "index": 16,
+    "latencyMs": 1321,
+    "inputTokens": 992,
+    "estimatedCostUsd": 0.00009920000000000001,
+    "rootCause": {
+      "choice": "test_data",
+      "confidence": 0.9774194629212866,
+      "probabilities": {
+        "selector_drift": 0.0067826730411127,
+        "infra_flake": 0.005981453817821362,
+        "test_data": 0.9774194629212866,
+        "product_bug": 0.009816410219779328
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.017018013770550344,
+      "confidence": 0.9829819862294497
+    },
+    "visibleCrash": {
+      "noul": 0.008502502199354736,
+      "confidence": 0.9914974978006453
+    },
+    "severity": {
+      "score": 1.0168193310053701,
+      "confidence": 0.907934367669092,
+      "probabilities": {
+        "0": 0.05318041442942215,
+        "1": 0.8903059711879554,
+        "2": 0.04302748333045303,
+        "3": 0.013486131052169528
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-018",
+    "index": 17,
+    "latencyMs": 979,
+    "inputTokens": 973,
+    "estimatedCostUsd": 0.00009730000000000001,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9870713776031327,
+      "probabilities": {
+        "product_bug": 0.005504907722488782,
+        "selector_drift": 0.002852685573708557,
+        "infra_flake": 0.9870713776031327,
+        "test_data": 0.004571029100670055
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.6456262901245405,
+      "confidence": 0.6456262901245405
+    },
+    "visibleCrash": {
+      "noul": 0.028400590320487612,
+      "confidence": 0.9715994096795123
+    },
+    "severity": {
+      "score": 0.12853557507570196,
+      "confidence": 0.8446295268304183,
+      "probabilities": {
+        "0": 0.9065805696870802,
+        "1": 0.0642919144001067,
+        "2": 0.023138887062843796,
+        "3": 0.00598862884996922
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-019",
+    "index": 18,
+    "latencyMs": 1280,
+    "inputTokens": 992,
+    "estimatedCostUsd": 0.00009920000000000001,
+    "rootCause": {
+      "choice": "test_data",
+      "confidence": 0.9802235698839291,
+      "probabilities": {
+        "test_data": 0.9802235698839291,
+        "infra_flake": 0.005129437180325853,
+        "selector_drift": 0.005613451934196615,
+        "product_bug": 0.009033541001548477
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.013734361587180397,
+      "confidence": 0.9862656384128196
+    },
+    "visibleCrash": {
+      "noul": 0.00801006948956682,
+      "confidence": 0.9919899305104332
+    },
+    "severity": {
+      "score": 1.0031296733045951,
+      "confidence": 0.9146835692934552,
+      "probabilities": {
+        "0": 0.06102064288247101,
+        "1": 0.8868994301429521,
+        "2": 0.04000953776208742,
+        "3": 0.012070389212489405
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-020",
+    "index": 19,
+    "latencyMs": 932,
+    "inputTokens": 975,
+    "estimatedCostUsd": 0.0000975,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9420812965973119,
+      "probabilities": {
+        "test_data": 0.011521205949156042,
+        "infra_flake": 0.9420812965973119,
+        "product_bug": 0.034134032870273306,
+        "selector_drift": 0.012263464583258686
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.5321240777087161,
+      "confidence": 0.5321240777087161
+    },
+    "visibleCrash": {
+      "noul": 0.00880064732949724,
+      "confidence": 0.9911993526705029
+    },
+    "severity": {
+      "score": 1.437108600478078,
+      "confidence": 0.27792794064923887,
+      "probabilities": {
+        "0": 0.35420263428583354,
+        "1": 0.07441261149593728,
+        "2": 0.3514582736725464,
+        "3": 0.21992648054568265
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-021",
+    "index": 20,
+    "latencyMs": 1217,
+    "inputTokens": 986,
+    "estimatedCostUsd": 0.0000986,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9755821382854764,
+      "probabilities": {
+        "selector_drift": 0.005070243450144573,
+        "infra_flake": 0.9755821382854764,
+        "test_data": 0.005908446812023586,
+        "product_bug": 0.013439171452355635
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.8922911650554848,
+      "confidence": 0.8922911650554848
+    },
+    "visibleCrash": {
+      "noul": 0.014924134057462046,
+      "confidence": 0.9850758659425379
+    },
+    "severity": {
+      "score": 0.4846836846662777,
+      "confidence": 0.5333177944028475,
+      "probabilities": {
+        "0": 0.7221444939679784,
+        "1": 0.10432250284009734,
+        "2": 0.14023782774959231,
+        "3": 0.033295175442331904
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-022",
+    "index": 21,
+    "latencyMs": 1146,
+    "inputTokens": 1009,
+    "estimatedCostUsd": 0.0001009,
+    "rootCause": {
+      "choice": "product_bug",
+      "confidence": 0.9833360136533017,
+      "probabilities": {
+        "test_data": 0.006555023367790685,
+        "selector_drift": 0.004285250625056735,
+        "infra_flake": 0.0058237123538511446,
+        "product_bug": 0.9833360136533017
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.00549578377738402,
+      "confidence": 0.9945042162226159
+    },
+    "visibleCrash": {
+      "noul": 0.9947892265998052,
+      "confidence": 0.9947892265998052
+    },
+    "severity": {
+      "score": 2.8581714747077465,
+      "confidence": 0.8337182870484713,
+      "probabilities": {
+        "0": 0.004128526353084406,
+        "1": 0.01288178379932504,
+        "2": 0.1036793786343506,
+        "3": 0.87931031121324
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-023",
+    "index": 22,
+    "latencyMs": 974,
+    "inputTokens": 973,
+    "estimatedCostUsd": 0.00009730000000000001,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9856820070220966,
+      "probabilities": {
+        "infra_flake": 0.9856820070220966,
+        "test_data": 0.005160874005695259,
+        "selector_drift": 0.002972545645809129,
+        "product_bug": 0.0061845733263989925
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.8074867349385483,
+      "confidence": 0.8074867349385483
+    },
+    "visibleCrash": {
+      "noul": 0.02822679136539722,
+      "confidence": 0.9717732086346027
+    },
+    "severity": {
+      "score": 0.12905089376844614,
+      "confidence": 0.8443258103328377,
+      "probabilities": {
+        "0": 0.9047255609082757,
+        "1": 0.06716373293516853,
+        "2": 0.022444957636389685,
+        "3": 0.005665748520166084
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-024",
+    "index": 23,
+    "latencyMs": 1117,
+    "inputTokens": 995,
+    "estimatedCostUsd": 0.0000995,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9887173381902965,
+      "probabilities": {
+        "infra_flake": 0.9887173381902965,
+        "selector_drift": 0.0026407328253011905,
+        "product_bug": 0.00583217538358394,
+        "test_data": 0.0028097536008181868
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9607609525736155,
+      "confidence": 0.9607609525736155
+    },
+    "visibleCrash": {
+      "noul": 0.09610415266194058,
+      "confidence": 0.9038958473380594
+    },
+    "severity": {
+      "score": 0.12978892352464977,
+      "confidence": 0.841787481549838,
+      "probabilities": {
+        "0": 0.9142489637421604,
+        "1": 0.05096378422415669,
+        "2": 0.02553661680055625,
+        "3": 0.009250635233126855
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-025",
+    "index": 24,
+    "latencyMs": 1194,
+    "inputTokens": 992,
+    "estimatedCostUsd": 0.00009920000000000001,
+    "rootCause": {
+      "choice": "test_data",
+      "confidence": 0.9818989575524839,
+      "probabilities": {
+        "selector_drift": 0.005303289779058049,
+        "infra_flake": 0.005212303908160514,
+        "product_bug": 0.00758544876029757,
+        "test_data": 0.9818989575524839
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.021384131567630065,
+      "confidence": 0.9786158684323699
+    },
+    "visibleCrash": {
+      "noul": 0.008073086764696993,
+      "confidence": 0.991926913235303
+    },
+    "severity": {
+      "score": 1.0118247017306135,
+      "confidence": 0.9041826358825793,
+      "probabilities": {
+        "0": 0.06074108392869987,
+        "1": 0.8798271784040056,
+        "2": 0.046297689675275686,
+        "3": 0.013134047992018843
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-026",
+    "index": 25,
+    "latencyMs": 1215,
+    "inputTokens": 973,
+    "estimatedCostUsd": 0.00009730000000000001,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9849775268518289,
+      "probabilities": {
+        "product_bug": 0.0082361297240136,
+        "selector_drift": 0.0031386585923794726,
+        "infra_flake": 0.9849775268518289,
+        "test_data": 0.003647684831777995
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9619721649104453,
+      "confidence": 0.9619721649104453
+    },
+    "visibleCrash": {
+      "noul": 0.07202827800561684,
+      "confidence": 0.9279717219943832
+    },
+    "severity": {
+      "score": 0.12293790944612834,
+      "confidence": 0.8491306276506859,
+      "probabilities": {
+        "0": 0.9203998162305581,
+        "1": 0.0476060996961318,
+        "2": 0.020650442469933566,
+        "3": 0.011343641603376468
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-027",
+    "index": 26,
+    "latencyMs": 1159,
+    "inputTokens": 963,
+    "estimatedCostUsd": 0.00009630000000000001,
+    "rootCause": {
+      "choice": "selector_drift",
+      "confidence": 0.983446640137443,
+      "probabilities": {
+        "product_bug": 0.005533302354535623,
+        "test_data": 0.004915857726420401,
+        "selector_drift": 0.983446640137443,
+        "infra_flake": 0.006104199781600987
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.02086511161523038,
+      "confidence": 0.9791348883847697
+    },
+    "visibleCrash": {
+      "noul": 0.005408362441030323,
+      "confidence": 0.9945916375589696
+    },
+    "severity": {
+      "score": 1.03027821887812,
+      "confidence": 0.9213939791682424,
+      "probabilities": {
+        "0": 0.030294895271870268,
+        "1": 0.9162475835744738,
+        "2": 0.04634192815732179,
+        "3": 0.00711559299633424
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-028",
+    "index": 27,
+    "latencyMs": 1234,
+    "inputTokens": 986,
+    "estimatedCostUsd": 0.0000986,
+    "rootCause": {
+      "choice": "test_data",
+      "confidence": 0.9823519255170281,
+      "probabilities": {
+        "infra_flake": 0.006472653328821768,
+        "product_bug": 0.005901314250198489,
+        "test_data": 0.9823519255170281,
+        "selector_drift": 0.005274106903951752
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.03411770884185778,
+      "confidence": 0.9658822911581422
+    },
+    "visibleCrash": {
+      "noul": 0.011139970770500373,
+      "confidence": 0.9888600292294996
+    },
+    "severity": {
+      "score": 0.6958811239566992,
+      "confidence": 0.6975843796694284,
+      "probabilities": {
+        "0": 0.32593457048856794,
+        "1": 0.6561756314519098,
+        "2": 0.013963901673777356,
+        "3": 0.003925896385744883
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-029",
+    "index": 28,
+    "latencyMs": 1149,
+    "inputTokens": 992,
+    "estimatedCostUsd": 0.00009920000000000001,
+    "rootCause": {
+      "choice": "selector_drift",
+      "confidence": 0.9823214718028078,
+      "probabilities": {
+        "product_bug": 0.005525852260209024,
+        "infra_flake": 0.0067141540338362836,
+        "test_data": 0.005438521903146754,
+        "selector_drift": 0.9823214718028078
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.037030228364044314,
+      "confidence": 0.9629697716359557
+    },
+    "visibleCrash": {
+      "noul": 0.004966410218832323,
+      "confidence": 0.9950335897811676
+    },
+    "severity": {
+      "score": 1.020414808391966,
+      "confidence": 0.8801567307186453,
+      "probabilities": {
+        "0": 0.07081042549886198,
+        "1": 0.8634146769840744,
+        "2": 0.040324561143298875,
+        "3": 0.025450336373764638
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-030",
+    "index": 29,
+    "latencyMs": 1282,
+    "inputTokens": 964,
+    "estimatedCostUsd": 0.00009640000000000001,
+    "rootCause": {
+      "choice": "selector_drift",
+      "confidence": 0.9849583903761822,
+      "probabilities": {
+        "product_bug": 0.004803093323068998,
+        "test_data": 0.004688457242687816,
+        "selector_drift": 0.9849583903761822,
+        "infra_flake": 0.005550059058061057
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.02492522837524257,
+      "confidence": 0.9750747716247575
+    },
+    "visibleCrash": {
+      "noul": 0.005090980981264979,
+      "confidence": 0.994909019018735
+    },
+    "severity": {
+      "score": 1.0305399150551682,
+      "confidence": 0.9242086521403197,
+      "probabilities": {
+        "0": 0.027877191513198285,
+        "1": 0.9205969391199865,
+        "2": 0.04463463216526403,
+        "3": 0.00689123720155123
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-031",
+    "index": 30,
+    "latencyMs": 1196,
+    "inputTokens": 973,
+    "estimatedCostUsd": 0.00009730000000000001,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9878718922952504,
+      "probabilities": {
+        "test_data": 0.0029197117065630144,
+        "product_bug": 0.0066497182169983,
+        "selector_drift": 0.0025586777811883437,
+        "infra_flake": 0.9878718922952504
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9657965818062044,
+      "confidence": 0.9657965818062044
+    },
+    "visibleCrash": {
+      "noul": 0.08232856742583566,
+      "confidence": 0.9176714325741643
+    },
+    "severity": {
+      "score": 0.09858940341310246,
+      "confidence": 0.8768128390047181,
+      "probabilities": {
+        "0": 0.9371227286905648,
+        "1": 0.03630765003150875,
+        "2": 0.017427110452185906,
+        "3": 0.009142510825740635
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-032",
+    "index": 31,
+    "latencyMs": 1060,
+    "inputTokens": 971,
+    "estimatedCostUsd": 0.0000971,
+    "rootCause": {
+      "choice": "selector_drift",
+      "confidence": 0.9910794905524641,
+      "probabilities": {
+        "infra_flake": 0.003439346728372112,
+        "product_bug": 0.0027361721829798507,
+        "selector_drift": 0.9910794905524641,
+        "test_data": 0.002744990536183801
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.016534428885671068,
+      "confidence": 0.983465571114329
+    },
+    "visibleCrash": {
+      "noul": 0.004119184984390572,
+      "confidence": 0.9958808150156094
+    },
+    "severity": {
+      "score": 1.0098844991060454,
+      "confidence": 0.959242930224028,
+      "probabilities": {
+        "0": 0.020956093498150696,
+        "1": 0.9514461224067298,
+        "2": 0.02435497558604297,
+        "3": 0.003242808509076539
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-033",
+    "index": 32,
+    "latencyMs": 1264,
+    "inputTokens": 973,
+    "estimatedCostUsd": 0.00009730000000000001,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.986562614925068,
+      "probabilities": {
+        "test_data": 0.004841207649866194,
+        "selector_drift": 0.0030530900985326318,
+        "infra_flake": 0.986562614925068,
+        "product_bug": 0.005543087326533234
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.7269711016043455,
+      "confidence": 0.7269711016043455
+    },
+    "visibleCrash": {
+      "noul": 0.028669979126967136,
+      "confidence": 0.9713300208730329
+    },
+    "severity": {
+      "score": 0.12069621721197812,
+      "confidence": 0.8529661909959751,
+      "probabilities": {
+        "0": 0.913660422010929,
+        "1": 0.05780566241401391,
+        "2": 0.02271119192720703,
+        "3": 0.005822723647850054
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-034",
+    "index": 33,
+    "latencyMs": 1171,
+    "inputTokens": 971,
+    "estimatedCostUsd": 0.0000971,
+    "rootCause": {
+      "choice": "selector_drift",
+      "confidence": 0.9903281097855149,
+      "probabilities": {
+        "test_data": 0.002999139059659179,
+        "product_bug": 0.0031902233759187964,
+        "infra_flake": 0.0034825277789070214,
+        "selector_drift": 0.9903281097855149
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.015844798971561914,
+      "confidence": 0.9841552010284381
+    },
+    "visibleCrash": {
+      "noul": 0.003962142855775895,
+      "confidence": 0.9960378571442242
+    },
+    "severity": {
+      "score": 1.0108297408241613,
+      "confidence": 0.9544726593481194,
+      "probabilities": {
+        "0": 0.023651731723446718,
+        "1": 0.9453256367886493,
+        "2": 0.02756379042820034,
+        "3": 0.0034588410597037426
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-035",
+    "index": 34,
+    "latencyMs": 1225,
+    "inputTokens": 991,
+    "estimatedCostUsd": 0.0000991,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9753320027760332,
+      "probabilities": {
+        "test_data": 0.007761332557129009,
+        "product_bug": 0.011298230682393029,
+        "selector_drift": 0.005608433984444877,
+        "infra_flake": 0.9753320027760332
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9126301154232332,
+      "confidence": 0.9126301154232332
+    },
+    "visibleCrash": {
+      "noul": 0.011347750409934416,
+      "confidence": 0.9886522495900656
+    },
+    "severity": {
+      "score": 0.20819397959668498,
+      "confidence": 0.7591868180309471,
+      "probabilities": {
+        "0": 0.8675077292180521,
+        "1": 0.06828833362721917,
+        "2": 0.05270616549472036,
+        "3": 0.011497771660008359
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-036",
+    "index": 35,
+    "latencyMs": 1150,
+    "inputTokens": 992,
+    "estimatedCostUsd": 0.00009920000000000001,
+    "rootCause": {
+      "choice": "test_data",
+      "confidence": 0.981528320540081,
+      "probabilities": {
+        "test_data": 0.981528320540081,
+        "product_bug": 0.008146046733216034,
+        "infra_flake": 0.004848942407775106,
+        "selector_drift": 0.005476690318927867
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.01641799230767644,
+      "confidence": 0.9835820076923234
+    },
+    "visibleCrash": {
+      "noul": 0.008086511377680548,
+      "confidence": 0.9919134886223194
+    },
+    "severity": {
+      "score": 1.011700377437067,
+      "confidence": 0.9103151816203762,
+      "probabilities": {
+        "0": 0.05620476568294407,
+        "1": 0.8889654359841608,
+        "2": 0.041754453545779315,
+        "3": 0.013075344787115828
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-037",
+    "index": 36,
+    "latencyMs": 1080,
+    "inputTokens": 991,
+    "estimatedCostUsd": 0.0000991,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9760387778308443,
+      "probabilities": {
+        "product_bug": 0.011268441813862074,
+        "selector_drift": 0.0052570305392258395,
+        "infra_flake": 0.9760387778308443,
+        "test_data": 0.0074357498160677335
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.8914291583968333,
+      "confidence": 0.8914291583968333
+    },
+    "visibleCrash": {
+      "noul": 0.012056095428702012,
+      "confidence": 0.9879439045712981
+    },
+    "severity": {
+      "score": 0.1872817834333255,
+      "confidence": 0.7795767281748072,
+      "probabilities": {
+        "0": 0.8827204164667173,
+        "1": 0.05989198418134169,
+        "2": 0.044772998803839316,
+        "3": 0.012614600548101722
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-038",
+    "index": 37,
+    "latencyMs": 1186,
+    "inputTokens": 966,
+    "estimatedCostUsd": 0.0000966,
+    "rootCause": {
+      "choice": "test_data",
+      "confidence": 0.5996590623331272,
+      "probabilities": {
+        "test_data": 0.5996590623331272,
+        "infra_flake": 0.17759763610488913,
+        "product_bug": 0.157087600790747,
+        "selector_drift": 0.06565570077123672
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.1236398294901407,
+      "confidence": 0.8763601705098593
+    },
+    "visibleCrash": {
+      "noul": 0.01526346831726303,
+      "confidence": 0.9847365316827369
+    },
+    "severity": {
+      "score": 1.7438567373351108,
+      "confidence": 0.567825918125312,
+      "probabilities": {
+        "0": 0.10486407573519595,
+        "1": 0.18990570272557153,
+        "2": 0.5617396300081582,
+        "3": 0.14349059153107435
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": false
+  },
+  {
+    "id": "CI-039",
+    "index": 38,
+    "latencyMs": 981,
+    "inputTokens": 986,
+    "estimatedCostUsd": 0.0000986,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9736129734652313,
+      "probabilities": {
+        "selector_drift": 0.00617250372243568,
+        "product_bug": 0.013648274112167116,
+        "test_data": 0.0065662487001659255,
+        "infra_flake": 0.9736129734652313
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.8958345506422337,
+      "confidence": 0.8958345506422337
+    },
+    "visibleCrash": {
+      "noul": 0.015989273654478713,
+      "confidence": 0.9840107263455212
+    },
+    "severity": {
+      "score": 0.5361455691430901,
+      "confidence": 0.5022127196909771,
+      "probabilities": {
+        "0": 0.6963415939974457,
+        "1": 0.11180473508356244,
+        "2": 0.15122017869744817,
+        "3": 0.0406334922215438
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-040",
+    "index": 39,
+    "latencyMs": 1024,
+    "inputTokens": 993,
+    "estimatedCostUsd": 0.0000993,
+    "rootCause": {
+      "choice": "test_data",
+      "confidence": 0.9802692439385199,
+      "probabilities": {
+        "selector_drift": 0.00564056608289886,
+        "product_bug": 0.008736796222976021,
+        "infra_flake": 0.005353393755605128,
+        "test_data": 0.9802692439385199
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.020485837262192892,
+      "confidence": 0.979514162737807
+    },
+    "visibleCrash": {
+      "noul": 0.008417291829047213,
+      "confidence": 0.9915827081709527
+    },
+    "severity": {
+      "score": 1.0203605301609424,
+      "confidence": 0.9042452496531501,
+      "probabilities": {
+        "0": 0.052652544295064045,
+        "1": 0.8885566635984883,
+        "2": 0.044568509756889,
+        "3": 0.01422228234955874
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-041",
+    "index": 40,
+    "latencyMs": 1191,
+    "inputTokens": 973,
+    "estimatedCostUsd": 0.00009730000000000001,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9872067988925123,
+      "probabilities": {
+        "test_data": 0.003106138034771617,
+        "product_bug": 0.006876825128609381,
+        "infra_flake": 0.9872067988925123,
+        "selector_drift": 0.0028102379441067955
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9696399317299867,
+      "confidence": 0.9696399317299867
+    },
+    "visibleCrash": {
+      "noul": 0.08245213416932766,
+      "confidence": 0.9175478658306724
+    },
+    "severity": {
+      "score": 0.09537562329217715,
+      "confidence": 0.8807814924277966,
+      "probabilities": {
+        "0": 0.9374919669488166,
+        "1": 0.037862047985779065,
+        "2": 0.01642437988981466,
+        "3": 0.008221605175589586
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-042",
+    "index": 41,
+    "latencyMs": 1269,
+    "inputTokens": 967,
+    "estimatedCostUsd": 0.0000967,
+    "rootCause": {
+      "choice": "product_bug",
+      "confidence": 0.9781929250054492,
+      "probabilities": {
+        "selector_drift": 0.0042702993731958405,
+        "infra_flake": 0.009008088677952022,
+        "product_bug": 0.9781929250054492,
+        "test_data": 0.00852868694340292
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.012436197021344296,
+      "confidence": 0.9875638029786556
+    },
+    "visibleCrash": {
+      "noul": 0.9908782586250354,
+      "confidence": 0.9908782586250354
+    },
+    "severity": {
+      "score": 2.724205300944376,
+      "confidence": 0.7224260231227677,
+      "probabilities": {
+        "0": 0.007586076706527292,
+        "1": 0.015461138881582568,
+        "2": 0.22211419117287695,
+        "3": 0.7548385932390133
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-043",
+    "index": 42,
+    "latencyMs": 1150,
+    "inputTokens": 997,
+    "estimatedCostUsd": 0.00009970000000000001,
+    "rootCause": {
+      "choice": "product_bug",
+      "confidence": 0.9808182085488765,
+      "probabilities": {
+        "product_bug": 0.9808182085488765,
+        "infra_flake": 0.009524917734360119,
+        "selector_drift": 0.0034834437631668653,
+        "test_data": 0.006173429953596621
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.010568015371892572,
+      "confidence": 0.9894319846281073
+    },
+    "visibleCrash": {
+      "noul": 0.990652522988885,
+      "confidence": 0.990652522988885
+    },
+    "severity": {
+      "score": 2.8653584281899613,
+      "confidence": 0.8395207394466041,
+      "probabilities": {
+        "0": 0.007612317739905007,
+        "1": 0.013341775419733762,
+        "2": 0.08512106775085623,
+        "3": 0.893924839089505
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-044",
+    "index": 43,
+    "latencyMs": 1309,
+    "inputTokens": 993,
+    "estimatedCostUsd": 0.0000993,
+    "rootCause": {
+      "choice": "selector_drift",
+      "confidence": 0.9827401687345328,
+      "probabilities": {
+        "product_bug": 0.00593738794114359,
+        "infra_flake": 0.006564422246300186,
+        "test_data": 0.004758021078023367,
+        "selector_drift": 0.9827401687345328
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.03454071305877898,
+      "confidence": 0.9654592869412211
+    },
+    "visibleCrash": {
+      "noul": 0.0048703371093662745,
+      "confidence": 0.9951296628906338
+    },
+    "severity": {
+      "score": 1.0835365476319574,
+      "confidence": 0.82249633107917,
+      "probabilities": {
+        "0": 0.05765616645155789,
+        "1": 0.8457997145787999,
+        "2": 0.05189552385576868,
+        "3": 0.04464859511387339
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-045",
+    "index": 44,
+    "latencyMs": 1331,
+    "inputTokens": 992,
+    "estimatedCostUsd": 0.00009920000000000001,
+    "rootCause": {
+      "choice": "test_data",
+      "confidence": 0.982739123526463,
+      "probabilities": {
+        "selector_drift": 0.005013777110615241,
+        "infra_flake": 0.004725493936642564,
+        "test_data": 0.982739123526463,
+        "product_bug": 0.007521605426279205
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.02036763895747085,
+      "confidence": 0.9796323610425292
+    },
+    "visibleCrash": {
+      "noul": 0.009286526038917312,
+      "confidence": 0.9907134739610826
+    },
+    "severity": {
+      "score": 1.0043662143451044,
+      "confidence": 0.9153960002903125,
+      "probabilities": {
+        "0": 0.05930785469861054,
+        "1": 0.8900603521790171,
+        "2": 0.03758951720103039,
+        "3": 0.013042275921342154
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-046",
+    "index": 45,
+    "latencyMs": 1295,
+    "inputTokens": 986,
+    "estimatedCostUsd": 0.0000986,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9744349976589114,
+      "probabilities": {
+        "selector_drift": 0.005598458330203186,
+        "infra_flake": 0.9744349976589114,
+        "test_data": 0.006214647853174802,
+        "product_bug": 0.013751896157710502
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.8697381248081749,
+      "confidence": 0.8697381248081749
+    },
+    "visibleCrash": {
+      "noul": 0.01541991472382683,
+      "confidence": 0.9845800852761732
+    },
+    "severity": {
+      "score": 0.49190235470665156,
+      "confidence": 0.5325593552296175,
+      "probabilities": {
+        "0": 0.7127034059165205,
+        "1": 0.11939786698711448,
+        "2": 0.1311916935695583,
+        "3": 0.03670703352680684
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-047",
+    "index": 46,
+    "latencyMs": 1107,
+    "inputTokens": 973,
+    "estimatedCostUsd": 0.00009730000000000001,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9856326315169187,
+      "probabilities": {
+        "product_bug": 0.007864229131681878,
+        "infra_flake": 0.9856326315169187,
+        "test_data": 0.0034110438253789673,
+        "selector_drift": 0.0030920955260205613
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9590860016303201,
+      "confidence": 0.9590860016303201
+    },
+    "visibleCrash": {
+      "noul": 0.0481262833859995,
+      "confidence": 0.9518737166140006
+    },
+    "severity": {
+      "score": 0.1200995094741227,
+      "confidence": 0.8522246811447634,
+      "probabilities": {
+        "0": 0.9228304897057708,
+        "1": 0.04514161376750306,
+        "2": 0.021125793873559253,
+        "3": 0.010902102653167043
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-048",
+    "index": 47,
+    "latencyMs": 1179,
+    "inputTokens": 975,
+    "estimatedCostUsd": 0.0000975,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9409405380160971,
+      "probabilities": {
+        "test_data": 0.011423132316429342,
+        "product_bug": 0.03492315420582656,
+        "selector_drift": 0.01271317546164699,
+        "infra_flake": 0.9409405380160971
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.5565845840781232,
+      "confidence": 0.5565845840781232
+    },
+    "visibleCrash": {
+      "noul": 0.009798651331219215,
+      "confidence": 0.9902013486687807
+    },
+    "severity": {
+      "score": 1.5131753456137893,
+      "confidence": 0.27298209622403036,
+      "probabilities": {
+        "0": 0.3357503900136498,
+        "1": 0.07251754337223199,
+        "2": 0.3345383976007972,
+        "3": 0.25719366901332097
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-049",
+    "index": 48,
+    "latencyMs": 1045,
+    "inputTokens": 973,
+    "estimatedCostUsd": 0.00009730000000000001,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.987110471056972,
+      "probabilities": {
+        "selector_drift": 0.0028149733966786926,
+        "product_bug": 0.0069421879788507815,
+        "test_data": 0.003132367567498422,
+        "infra_flake": 0.987110471056972
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9742832507483056,
+      "confidence": 0.9742832507483056
+    },
+    "visibleCrash": {
+      "noul": 0.07015203115851845,
+      "confidence": 0.9298479688414816
+    },
+    "severity": {
+      "score": 0.10918361934627317,
+      "confidence": 0.8644818703899875,
+      "probabilities": {
+        "0": 0.930896024660669,
+        "1": 0.039558641775898226,
+        "2": 0.019011023119922657,
+        "3": 0.010534310443509876
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-050",
+    "index": 49,
+    "latencyMs": 1193,
+    "inputTokens": 963,
+    "estimatedCostUsd": 0.00009630000000000001,
+    "rootCause": {
+      "choice": "selector_drift",
+      "confidence": 0.9843071526026773,
+      "probabilities": {
+        "infra_flake": 0.005753673110884735,
+        "test_data": 0.004729819262865837,
+        "selector_drift": 0.9843071526026773,
+        "product_bug": 0.0052093550235722446
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.02718955812336899,
+      "confidence": 0.972810441876631
+    },
+    "visibleCrash": {
+      "noul": 0.005782874748373955,
+      "confidence": 0.994217125251626
+    },
+    "severity": {
+      "score": 1.0357193997464962,
+      "confidence": 0.9117416590197365,
+      "probabilities": {
+        "0": 0.03264701093051855,
+        "1": 0.906527360496865,
+        "2": 0.053284846468217635,
+        "3": 0.00754078210439863
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-051",
+    "index": 50,
+    "latencyMs": 879,
+    "inputTokens": 972,
+    "estimatedCostUsd": 0.0000972,
+    "rootCause": {
+      "choice": "selector_drift",
+      "confidence": 0.9905872437460812,
+      "probabilities": {
+        "selector_drift": 0.9905872437460812,
+        "infra_flake": 0.0033653342037627044,
+        "product_bug": 0.0030549396876118026,
+        "test_data": 0.002992482362544454
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.01263394022710276,
+      "confidence": 0.9873660597728972
+    },
+    "visibleCrash": {
+      "noul": 0.003997738388228834,
+      "confidence": 0.9960022616117712
+    },
+    "severity": {
+      "score": 1.0105566230358662,
+      "confidence": 0.9524621380058331,
+      "probabilities": {
+        "0": 0.025435601459420844,
+        "1": 0.942468149720228,
+        "2": 0.02820027314541606,
+        "3": 0.003895975674935369
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-052",
+    "index": 51,
+    "latencyMs": 982,
+    "inputTokens": 986,
+    "estimatedCostUsd": 0.0000986,
+    "rootCause": {
+      "choice": "test_data",
+      "confidence": 0.9845546392558395,
+      "probabilities": {
+        "test_data": 0.9845546392558395,
+        "product_bug": 0.005187135791196413,
+        "infra_flake": 0.005510871772751056,
+        "selector_drift": 0.004747353180212947
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.024673420436045763,
+      "confidence": 0.9753265795639542
+    },
+    "visibleCrash": {
+      "noul": 0.008947613626105032,
+      "confidence": 0.9910523863738949
+    },
+    "severity": {
+      "score": 0.6808231198500111,
+      "confidence": 0.6884660181811753,
+      "probabilities": {
+        "0": 0.3431882372261285,
+        "1": 0.6370119502591677,
+        "2": 0.01558826795326801,
+        "3": 0.00421154456143581
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-053",
+    "index": 52,
+    "latencyMs": 811,
+    "inputTokens": 973,
+    "estimatedCostUsd": 0.00009730000000000001,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9862411787198082,
+      "probabilities": {
+        "selector_drift": 0.0028461585709103157,
+        "test_data": 0.005361615207846493,
+        "product_bug": 0.005551047501435132,
+        "infra_flake": 0.9862411787198082
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.764126534323507,
+      "confidence": 0.764126534323507
+    },
+    "visibleCrash": {
+      "noul": 0.027977316092615456,
+      "confidence": 0.9720226839073846
+    },
+    "severity": {
+      "score": 0.13463896119616225,
+      "confidence": 0.8380066672578854,
+      "probabilities": {
+        "0": 0.9023762399620255,
+        "1": 0.06684943254611996,
+        "2": 0.02453345382552152,
+        "3": 0.006240873666333089
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-054",
+    "index": 53,
+    "latencyMs": 692,
+    "inputTokens": 980,
+    "estimatedCostUsd": 0.000098,
+    "rootCause": {
+      "choice": "test_data",
+      "confidence": 0.9847514217717773,
+      "probabilities": {
+        "test_data": 0.9847514217717773,
+        "selector_drift": 0.0038625949127015355,
+        "infra_flake": 0.005924421982302749,
+        "product_bug": 0.005461561333218319
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.04477149305530929,
+      "confidence": 0.9552285069446907
+    },
+    "visibleCrash": {
+      "noul": 0.008109521363724321,
+      "confidence": 0.9918904786362757
+    },
+    "severity": {
+      "score": 0.9044887566531548,
+      "confidence": 0.8383850445575947,
+      "probabilities": {
+        "0": 0.1340107499294045,
+        "1": 0.8338222286605741,
+        "2": 0.025834536237482806,
+        "3": 0.0063324851725383375
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-055",
+    "index": 54,
+    "latencyMs": 710,
+    "inputTokens": 973,
+    "estimatedCostUsd": 0.00009730000000000001,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9873831848624761,
+      "probabilities": {
+        "product_bug": 0.005557314377645641,
+        "test_data": 0.004307443992586987,
+        "infra_flake": 0.9873831848624761,
+        "selector_drift": 0.0027520567672910433
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.7471488963392363,
+      "confidence": 0.7471488963392363
+    },
+    "visibleCrash": {
+      "noul": 0.026442809461872316,
+      "confidence": 0.9735571905381278
+    },
+    "severity": {
+      "score": 0.13434346670080477,
+      "confidence": 0.8380379994430204,
+      "probabilities": {
+        "0": 0.9041861387146044,
+        "1": 0.06438093645397436,
+        "2": 0.02433624424743278,
+        "3": 0.007096680583988282
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-056",
+    "index": 55,
+    "latencyMs": 698,
+    "inputTokens": 1009,
+    "estimatedCostUsd": 0.0001009,
+    "rootCause": {
+      "choice": "product_bug",
+      "confidence": 0.9836675593480767,
+      "probabilities": {
+        "selector_drift": 0.004197757910158794,
+        "test_data": 0.006510375532047252,
+        "infra_flake": 0.005624307209717505,
+        "product_bug": 0.9836675593480767
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.006979268619511932,
+      "confidence": 0.9930207313804882
+    },
+    "visibleCrash": {
+      "noul": 0.9943992228803443,
+      "confidence": 0.9943992228803443
+    },
+    "severity": {
+      "score": 2.8512237521127997,
+      "confidence": 0.8268633711654925,
+      "probabilities": {
+        "0": 0.004210074812253416,
+        "1": 0.013159878906043527,
+        "2": 0.10982626563835297,
+        "3": 0.8728037806433501
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-057",
+    "index": 56,
+    "latencyMs": 776,
+    "inputTokens": 992,
+    "estimatedCostUsd": 0.00009920000000000001,
+    "rootCause": {
+      "choice": "test_data",
+      "confidence": 0.9794727792938019,
+      "probabilities": {
+        "selector_drift": 0.006173200441951701,
+        "test_data": 0.9794727792938019,
+        "product_bug": 0.008812276751523464,
+        "infra_flake": 0.005541743512722821
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.016801611043996367,
+      "confidence": 0.9831983889560036
+    },
+    "visibleCrash": {
+      "noul": 0.009240713325318534,
+      "confidence": 0.9907592866746815
+    },
+    "severity": {
+      "score": 1.0021779141539895,
+      "confidence": 0.9143962925295213,
+      "probabilities": {
+        "0": 0.062139021736624785,
+        "1": 0.8854460162015896,
+        "2": 0.04051298823295707,
+        "3": 0.011901973828828592
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-058",
+    "index": 57,
+    "latencyMs": 369,
+    "inputTokens": 986,
+    "estimatedCostUsd": 0.0000986,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9734926290335767,
+      "probabilities": {
+        "infra_flake": 0.9734926290335767,
+        "test_data": 0.0066346503309174095,
+        "selector_drift": 0.00612263914750859,
+        "product_bug": 0.013750081487997126
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9046309633061805,
+      "confidence": 0.9046309633061805
+    },
+    "visibleCrash": {
+      "noul": 0.014392824959807949,
+      "confidence": 0.9856071750401919
+    },
+    "severity": {
+      "score": 0.4244466805688908,
+      "confidence": 0.5756641122922679,
+      "probabilities": {
+        "0": 0.7498042283055256,
+        "1": 0.10465779500959636,
+        "2": 0.11682504449533958,
+        "3": 0.028712932189538423
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-059",
+    "index": 58,
+    "latencyMs": 679,
+    "inputTokens": 960,
+    "estimatedCostUsd": 0.000096,
+    "rootCause": {
+      "choice": "selector_drift",
+      "confidence": 0.9827696014596524,
+      "probabilities": {
+        "selector_drift": 0.9827696014596524,
+        "test_data": 0.004858574676417057,
+        "product_bug": 0.0057972447870848895,
+        "infra_flake": 0.006574579076845568
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.033078292938924544,
+      "confidence": 0.9669217070610756
+    },
+    "visibleCrash": {
+      "noul": 0.005472781622560669,
+      "confidence": 0.9945272183774393
+    },
+    "severity": {
+      "score": 1.0469871534726878,
+      "confidence": 0.9002586638183868,
+      "probabilities": {
+        "0": 0.031021288969946537,
+        "1": 0.9008230542230088,
+        "2": 0.058302871171455176,
+        "3": 0.009852785635589554
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-060",
+    "index": 59,
+    "latencyMs": 1128,
+    "inputTokens": 983,
+    "estimatedCostUsd": 0.0000983,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.928234892798471,
+      "probabilities": {
+        "selector_drift": 0.014091840554150279,
+        "test_data": 0.014338565830324425,
+        "product_bug": 0.04333470081705413,
+        "infra_flake": 0.928234892798471
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.8487781598544519,
+      "confidence": 0.8487781598544519
+    },
+    "visibleCrash": {
+      "noul": 0.01604606323011548,
+      "confidence": 0.9839539367698846
+    },
+    "severity": {
+      "score": 0.7929177894678323,
+      "confidence": 0.3072448991820056,
+      "probabilities": {
+        "0": 0.6552587576099199,
+        "1": 0.07376984793157794,
+        "2": 0.09376624183925204,
+        "3": 0.1772051526192501
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": false
+  },
+  {
+    "id": "CI-061",
+    "index": 60,
+    "latencyMs": 754,
+    "inputTokens": 995,
+    "estimatedCostUsd": 0.0000995,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9882029671984334,
+      "probabilities": {
+        "infra_flake": 0.9882029671984334,
+        "product_bug": 0.006013364191299952,
+        "selector_drift": 0.002774727598257431,
+        "test_data": 0.003008941012009099
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9506490050501227,
+      "confidence": 0.9506490050501227
+    },
+    "visibleCrash": {
+      "noul": 0.12344237688731087,
+      "confidence": 0.8765576231126893
+    },
+    "severity": {
+      "score": 0.13149089977388362,
+      "confidence": 0.8395409435775844,
+      "probabilities": {
+        "0": 0.9152290578569313,
+        "1": 0.04761111417178405,
+        "2": 0.027599698311754156,
+        "3": 0.009560129659530424
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-062",
+    "index": 61,
+    "latencyMs": 707,
+    "inputTokens": 986,
+    "estimatedCostUsd": 0.0000986,
+    "rootCause": {
+      "choice": "test_data",
+      "confidence": 0.9850077528927318,
+      "probabilities": {
+        "selector_drift": 0.0043894891574931165,
+        "infra_flake": 0.005468781144200048,
+        "product_bug": 0.005133976805575011,
+        "test_data": 0.9850077528927318
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.03151445352350507,
+      "confidence": 0.9684855464764949
+    },
+    "visibleCrash": {
+      "noul": 0.009703176607729482,
+      "confidence": 0.9902968233922705
+    },
+    "severity": {
+      "score": 0.681303625448156,
+      "confidence": 0.6911822167448136,
+      "probabilities": {
+        "0": 0.33995612057551633,
+        "1": 0.6423533896641118,
+        "2": 0.014121233497071528,
+        "3": 0.003569256263300407
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-063",
+    "index": 62,
+    "latencyMs": 632,
+    "inputTokens": 991,
+    "estimatedCostUsd": 0.0000991,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9750002316343577,
+      "probabilities": {
+        "infra_flake": 0.9750002316343577,
+        "product_bug": 0.011420527910386186,
+        "test_data": 0.008000980667546566,
+        "selector_drift": 0.005578259787709624
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9101874284589418,
+      "confidence": 0.9101874284589418
+    },
+    "visibleCrash": {
+      "noul": 0.010857645540118612,
+      "confidence": 0.9891423544598814
+    },
+    "severity": {
+      "score": 0.22322102924669626,
+      "confidence": 0.7432309111597803,
+      "probabilities": {
+        "0": 0.862718074905637,
+        "1": 0.06509738059897242,
+        "2": 0.05842998483844807,
+        "3": 0.013754559656942562
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-064",
+    "index": 63,
+    "latencyMs": 605,
+    "inputTokens": 973,
+    "estimatedCostUsd": 0.00009730000000000001,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.986185324213361,
+      "probabilities": {
+        "product_bug": 0.007811054391675434,
+        "infra_flake": 0.986185324213361,
+        "selector_drift": 0.0027652095587000886,
+        "test_data": 0.003238411836263286
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9681259037018023,
+      "confidence": 0.9681259037018023
+    },
+    "visibleCrash": {
+      "noul": 0.08584224670863931,
+      "confidence": 0.9141577532913607
+    },
+    "severity": {
+      "score": 0.11755979814764335,
+      "confidence": 0.8552050573491751,
+      "probabilities": {
+        "0": 0.9237529214853935,
+        "1": 0.04549972511194035,
+        "2": 0.020181987172295576,
+        "3": 0.010565366230370618
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-065",
+    "index": 64,
+    "latencyMs": 595,
+    "inputTokens": 995,
+    "estimatedCostUsd": 0.0000995,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9883676161590639,
+      "probabilities": {
+        "test_data": 0.002722301902162354,
+        "product_bug": 0.0063866720666132595,
+        "selector_drift": 0.0025234098721605134,
+        "infra_flake": 0.9883676161590639
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9648639509646147,
+      "confidence": 0.9648639509646147
+    },
+    "visibleCrash": {
+      "noul": 0.08307141344745048,
+      "confidence": 0.9169285865525495
+    },
+    "severity": {
+      "score": 0.12984613462881242,
+      "confidence": 0.841516752551376,
+      "probabilities": {
+        "0": 0.9154098882208296,
+        "1": 0.04838962608841465,
+        "2": 0.027144948531869516,
+        "3": 0.009055537158886249
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-066",
+    "index": 65,
+    "latencyMs": 649,
+    "inputTokens": 963,
+    "estimatedCostUsd": 0.00009630000000000001,
+    "rootCause": {
+      "choice": "selector_drift",
+      "confidence": 0.9838772567362803,
+      "probabilities": {
+        "infra_flake": 0.0058341891207268955,
+        "test_data": 0.004913057847716522,
+        "product_bug": 0.005375496295276189,
+        "selector_drift": 0.9838772567362803
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.026967054887033933,
+      "confidence": 0.973032945112966
+    },
+    "visibleCrash": {
+      "noul": 0.005572071961745199,
+      "confidence": 0.9944279280382547
+    },
+    "severity": {
+      "score": 1.0362611227510774,
+      "confidence": 0.9144398791363451,
+      "probabilities": {
+        "0": 0.030024374955605858,
+        "1": 0.911637468405846,
+        "2": 0.050390815570413375,
+        "3": 0.007947341068134866
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-067",
+    "index": 66,
+    "latencyMs": 665,
+    "inputTokens": 963,
+    "estimatedCostUsd": 0.00009630000000000001,
+    "rootCause": {
+      "choice": "selector_drift",
+      "confidence": 0.9868165449629736,
+      "probabilities": {
+        "product_bug": 0.004323998895055366,
+        "test_data": 0.004244346277905382,
+        "selector_drift": 0.9868165449629736,
+        "infra_flake": 0.0046151098640657365
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.021423082569793313,
+      "confidence": 0.9785769174302066
+    },
+    "visibleCrash": {
+      "noul": 0.00505753815071686,
+      "confidence": 0.9949424618492833
+    },
+    "severity": {
+      "score": 1.0225903771842018,
+      "confidence": 0.9361671402453852,
+      "probabilities": {
+        "0": 0.026267172989429564,
+        "1": 0.9302229134905101,
+        "2": 0.03816227686648899,
+        "3": 0.005347636653571158
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-068",
+    "index": 67,
+    "latencyMs": 638,
+    "inputTokens": 980,
+    "estimatedCostUsd": 0.000098,
+    "rootCause": {
+      "choice": "test_data",
+      "confidence": 0.9850009163899711,
+      "probabilities": {
+        "selector_drift": 0.0041124230973818435,
+        "test_data": 0.9850009163899711,
+        "infra_flake": 0.005707182269267788,
+        "product_bug": 0.005179478243379262
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.039165546607277765,
+      "confidence": 0.9608344533927223
+    },
+    "visibleCrash": {
+      "noul": 0.0074496219164919926,
+      "confidence": 0.9925503780835081
+    },
+    "severity": {
+      "score": 0.9017689781117367,
+      "confidence": 0.8369802266211704,
+      "probabilities": {
+        "0": 0.1355833179027063,
+        "1": 0.833695848473197,
+        "2": 0.024089371233750354,
+        "3": 0.006631462390346311
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-069",
+    "index": 68,
+    "latencyMs": 644,
+    "inputTokens": 962,
+    "estimatedCostUsd": 0.00009620000000000001,
+    "rootCause": {
+      "choice": "product_bug",
+      "confidence": 0.9344870537209087,
+      "probabilities": {
+        "test_data": 0.048622674412371406,
+        "infra_flake": 0.01030349174176881,
+        "selector_drift": 0.006586780124951104,
+        "product_bug": 0.9344870537209087
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.009873049430826503,
+      "confidence": 0.9901269505691734
+    },
+    "visibleCrash": {
+      "noul": 0.9915851597498235,
+      "confidence": 0.9915851597498235
+    },
+    "severity": {
+      "score": 2.6565995288196844,
+      "confidence": 0.6870537066285234,
+      "probabilities": {
+        "0": 0.0052699691524732035,
+        "1": 0.01634742275026434,
+        "2": 0.2948957182223672,
+        "3": 0.6834868898748953
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-070",
+    "index": 69,
+    "latencyMs": 596,
+    "inputTokens": 995,
+    "estimatedCostUsd": 0.0000995,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9896392117637438,
+      "probabilities": {
+        "selector_drift": 0.002377556217183095,
+        "test_data": 0.0024751926139558447,
+        "product_bug": 0.005508039405117354,
+        "infra_flake": 0.9896392117637438
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9597344265124202,
+      "confidence": 0.9597344265124202
+    },
+    "visibleCrash": {
+      "noul": 0.10325148909366992,
+      "confidence": 0.8967485109063301
+    },
+    "severity": {
+      "score": 0.13569354272937045,
+      "confidence": 0.8351390938090559,
+      "probabilities": {
+        "0": 0.9112127014754793,
+        "1": 0.05136083853720868,
+        "2": 0.027946675769774113,
+        "3": 0.009479784217537852
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-071",
+    "index": 70,
+    "latencyMs": 642,
+    "inputTokens": 967,
+    "estimatedCostUsd": 0.0000967,
+    "rootCause": {
+      "choice": "product_bug",
+      "confidence": 0.9760675975022649,
+      "probabilities": {
+        "selector_drift": 0.004296620197631166,
+        "product_bug": 0.9760675975022649,
+        "infra_flake": 0.010405861685214806,
+        "test_data": 0.00922992061488921
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.010882215037021315,
+      "confidence": 0.9891177849629788
+    },
+    "visibleCrash": {
+      "noul": 0.9908538163325191,
+      "confidence": 0.9908538163325191
+    },
+    "severity": {
+      "score": 2.71967537645595,
+      "confidence": 0.7168722292606726,
+      "probabilities": {
+        "0": 0.009534730675512002,
+        "1": 0.018754897214082942,
+        "2": 0.21421063708934848,
+        "3": 0.7574997350210567
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-072",
+    "index": 71,
+    "latencyMs": 633,
+    "inputTokens": 992,
+    "estimatedCostUsd": 0.00009920000000000001,
+    "rootCause": {
+      "choice": "selector_drift",
+      "confidence": 0.981226505211948,
+      "probabilities": {
+        "product_bug": 0.006351395437411836,
+        "test_data": 0.005102633076485557,
+        "infra_flake": 0.007319466274154669,
+        "selector_drift": 0.981226505211948
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.04157666425289255,
+      "confidence": 0.9584233357471075
+    },
+    "visibleCrash": {
+      "noul": 0.005579581825149021,
+      "confidence": 0.994420418174851
+    },
+    "severity": {
+      "score": 1.043352351597003,
+      "confidence": 0.8398046885727102,
+      "probabilities": {
+        "0": 0.08055001741156921,
+        "1": 0.8328137264282353,
+        "2": 0.04937014331181866,
+        "3": 0.03726611284837677
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-073",
+    "index": 72,
+    "latencyMs": 663,
+    "inputTokens": 973,
+    "estimatedCostUsd": 0.00009730000000000001,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9843099257107655,
+      "probabilities": {
+        "product_bug": 0.008761875500508474,
+        "selector_drift": 0.0033485914233836304,
+        "infra_flake": 0.9843099257107655,
+        "test_data": 0.003579607365342339
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9527676257114551,
+      "confidence": 0.9527676257114551
+    },
+    "visibleCrash": {
+      "noul": 0.06319855942149889,
+      "confidence": 0.936801440578501
+    },
+    "severity": {
+      "score": 0.11430997245526385,
+      "confidence": 0.8587852262038931,
+      "probabilities": {
+        "0": 0.9265252897207144,
+        "1": 0.04346279605082957,
+        "2": 0.01918856628093333,
+        "3": 0.010823347947522538
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-074",
+    "index": 73,
+    "latencyMs": 541,
+    "inputTokens": 992,
+    "estimatedCostUsd": 0.00009920000000000001,
+    "rootCause": {
+      "choice": "test_data",
+      "confidence": 0.9799353921091538,
+      "probabilities": {
+        "selector_drift": 0.005877328638288726,
+        "infra_flake": 0.005878752495306877,
+        "product_bug": 0.008308526757250679,
+        "test_data": 0.9799353921091538
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.022398591842338996,
+      "confidence": 0.977601408157661
+    },
+    "visibleCrash": {
+      "noul": 0.007886089320407757,
+      "confidence": 0.9921139106795922
+    },
+    "severity": {
+      "score": 1.0106836092817546,
+      "confidence": 0.8974515529793378,
+      "probabilities": {
+        "0": 0.06689637445041527,
+        "1": 0.8705172421430816,
+        "2": 0.047592783080836684,
+        "3": 0.014993600325666545
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-075",
+    "index": 74,
+    "latencyMs": 533,
+    "inputTokens": 986,
+    "estimatedCostUsd": 0.0000986,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9728464436256383,
+      "probabilities": {
+        "product_bug": 0.014394460508441701,
+        "infra_flake": 0.9728464436256383,
+        "selector_drift": 0.006203533505221586,
+        "test_data": 0.0065555623606981936
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.865747696654895,
+      "confidence": 0.865747696654895
+    },
+    "visibleCrash": {
+      "noul": 0.015174049364172075,
+      "confidence": 0.9848259506358279
+    },
+    "severity": {
+      "score": 0.44946849728564214,
+      "confidence": 0.55567831699964,
+      "probabilities": {
+        "0": 0.7414118325594052,
+        "1": 0.0977047899192966,
+        "2": 0.13088642519754873,
+        "3": 0.029996952323749358
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-076",
+    "index": 75,
+    "latencyMs": 614,
+    "inputTokens": 967,
+    "estimatedCostUsd": 0.0000967,
+    "rootCause": {
+      "choice": "product_bug",
+      "confidence": 0.9779990262157913,
+      "probabilities": {
+        "infra_flake": 0.00944643269493342,
+        "product_bug": 0.9779990262157913,
+        "test_data": 0.008377843663892846,
+        "selector_drift": 0.004176697425382435
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.011965696836718056,
+      "confidence": 0.9880343031632819
+    },
+    "visibleCrash": {
+      "noul": 0.9931973030424107,
+      "confidence": 0.9931973030424107
+    },
+    "severity": {
+      "score": 2.7535056240026496,
+      "confidence": 0.7442334029014569,
+      "probabilities": {
+        "0": 0.005861120365049061,
+        "1": 0.012984405010758693,
+        "2": 0.2029422048806858,
+        "3": 0.7782122697435064
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-077",
+    "index": 76,
+    "latencyMs": 723,
+    "inputTokens": 984,
+    "estimatedCostUsd": 0.0000984,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9328519245607376,
+      "probabilities": {
+        "selector_drift": 0.011516910980459484,
+        "product_bug": 0.04304812444312847,
+        "test_data": 0.012583040015674524,
+        "infra_flake": 0.9328519245607376
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.8299824126814753,
+      "confidence": 0.8299824126814753
+    },
+    "visibleCrash": {
+      "noul": 0.014221376413683021,
+      "confidence": 0.9857786235863171
+    },
+    "severity": {
+      "score": 1.0109337095017903,
+      "confidence": 0.2075203957298689,
+      "probabilities": {
+        "0": 0.5872215406981589,
+        "1": 0.06563671415767493,
+        "2": 0.09612824008838283,
+        "3": 0.25101350505578324
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": false
+  },
+  {
+    "id": "CI-078",
+    "index": 77,
+    "latencyMs": 1001,
+    "inputTokens": 993,
+    "estimatedCostUsd": 0.0000993,
+    "rootCause": {
+      "choice": "selector_drift",
+      "confidence": 0.985627476609105,
+      "probabilities": {
+        "selector_drift": 0.985627476609105,
+        "test_data": 0.004281299145318436,
+        "infra_flake": 0.005298499634827306,
+        "product_bug": 0.00479272461074928
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.02419981638726513,
+      "confidence": 0.9758001836127348
+    },
+    "visibleCrash": {
+      "noul": 0.00474103978643818,
+      "confidence": 0.9952589602135617
+    },
+    "severity": {
+      "score": 1.0500299645919497,
+      "confidence": 0.8745761680775148,
+      "probabilities": {
+        "0": 0.0475739064256145,
+        "1": 0.881748508560275,
+        "2": 0.04375129901065655,
+        "3": 0.026926286003453925
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-079",
+    "index": 78,
+    "latencyMs": 708,
+    "inputTokens": 973,
+    "estimatedCostUsd": 0.00009730000000000001,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9862144331740638,
+      "probabilities": {
+        "selector_drift": 0.002984715275097448,
+        "product_bug": 0.005611262391105886,
+        "infra_flake": 0.9862144331740638,
+        "test_data": 0.005189589159732821
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.7192761756342652,
+      "confidence": 0.7192761756342652
+    },
+    "visibleCrash": {
+      "noul": 0.019050293848294972,
+      "confidence": 0.980949706151705
+    },
+    "severity": {
+      "score": 0.11925937089489055,
+      "confidence": 0.8548052020574157,
+      "probabilities": {
+        "0": 0.9131030764275453,
+        "1": 0.06051400230136928,
+        "2": 0.02040339521973454,
+        "3": 0.005979526051350731
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-080",
+    "index": 79,
+    "latencyMs": 802,
+    "inputTokens": 973,
+    "estimatedCostUsd": 0.00009730000000000001,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.987203831506419,
+      "probabilities": {
+        "selector_drift": 0.002737428339504796,
+        "infra_flake": 0.987203831506419,
+        "test_data": 0.004716995880405095,
+        "product_bug": 0.005341744273671066
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.7600013740189162,
+      "confidence": 0.7600013740189162
+    },
+    "visibleCrash": {
+      "noul": 0.032150283897184974,
+      "confidence": 0.9678497161028151
+    },
+    "severity": {
+      "score": 0.12461075526582423,
+      "confidence": 0.8490552079295683,
+      "probabilities": {
+        "0": 0.9084977762258407,
+        "1": 0.06417437875323333,
+        "2": 0.02154715855018764,
+        "3": 0.005780686470738545
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-081",
+    "index": 80,
+    "latencyMs": 575,
+    "inputTokens": 986,
+    "estimatedCostUsd": 0.0000986,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9727396619716366,
+      "probabilities": {
+        "product_bug": 0.014252114443129035,
+        "infra_flake": 0.9727396619716366,
+        "test_data": 0.006452641996400092,
+        "selector_drift": 0.006555581588834142
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9078949218457342,
+      "confidence": 0.9078949218457342
+    },
+    "visibleCrash": {
+      "noul": 0.014616165006743486,
+      "confidence": 0.9853838349932565
+    },
+    "severity": {
+      "score": 0.48828133289633935,
+      "confidence": 0.5360089481865349,
+      "probabilities": {
+        "0": 0.7126901345908647,
+        "1": 0.12129877192453918,
+        "2": 0.13105071948198815,
+        "3": 0.03496037400260795
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-082",
+    "index": 81,
+    "latencyMs": 1015,
+    "inputTokens": 963,
+    "estimatedCostUsd": 0.00009630000000000001,
+    "rootCause": {
+      "choice": "product_bug",
+      "confidence": 0.9229303815913571,
+      "probabilities": {
+        "selector_drift": 0.007255772753363833,
+        "test_data": 0.05743701287636019,
+        "infra_flake": 0.012376832778918856,
+        "product_bug": 0.9229303815913571
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.010163706539672102,
+      "confidence": 0.9898362934603279
+    },
+    "visibleCrash": {
+      "noul": 0.9897845263373343,
+      "confidence": 0.9897845263373343
+    },
+    "severity": {
+      "score": 2.6649843138850033,
+      "confidence": 0.6900300555458931,
+      "probabilities": {
+        "0": 0.005157020969216385,
+        "1": 0.018631713650327193,
+        "2": 0.2822811959066931,
+        "3": 0.6939300694737633
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-083",
+    "index": 82,
+    "latencyMs": 501,
+    "inputTokens": 959,
+    "estimatedCostUsd": 0.0000959,
+    "rootCause": {
+      "choice": "selector_drift",
+      "confidence": 0.9839196074591902,
+      "probabilities": {
+        "product_bug": 0.0051377214034135235,
+        "test_data": 0.004847791687942158,
+        "infra_flake": 0.006094879449454071,
+        "selector_drift": 0.9839196074591902
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.029985231360578204,
+      "confidence": 0.9700147686394218
+    },
+    "visibleCrash": {
+      "noul": 0.006180431362612399,
+      "confidence": 0.9938195686373876
+    },
+    "severity": {
+      "score": 1.0418317961060375,
+      "confidence": 0.9059974411185098,
+      "probabilities": {
+        "0": 0.03126325771465141,
+        "1": 0.9067471816889541,
+        "2": 0.05088406737210012,
+        "3": 0.011105493224294372
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-084",
+    "index": 83,
+    "latencyMs": 645,
+    "inputTokens": 1009,
+    "estimatedCostUsd": 0.0001009,
+    "rootCause": {
+      "choice": "product_bug",
+      "confidence": 0.9834327905476559,
+      "probabilities": {
+        "product_bug": 0.9834327905476559,
+        "infra_flake": 0.005343951399363617,
+        "selector_drift": 0.004032926059983525,
+        "test_data": 0.007190331992996992
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.006552393827195243,
+      "confidence": 0.9934476061728047
+    },
+    "visibleCrash": {
+      "noul": 0.9941666381610414,
+      "confidence": 0.9941666381610414
+    },
+    "severity": {
+      "score": 2.86065109032333,
+      "confidence": 0.8364298133600728,
+      "probabilities": {
+        "0": 0.0037672504899204165,
+        "1": 0.012177522154932868,
+        "2": 0.10369211389704328,
+        "3": 0.8803631134581035
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-085",
+    "index": 84,
+    "latencyMs": 482,
+    "inputTokens": 991,
+    "estimatedCostUsd": 0.0000991,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9762091254109837,
+      "probabilities": {
+        "test_data": 0.007422549759939007,
+        "infra_flake": 0.9762091254109837,
+        "selector_drift": 0.005449274943776891,
+        "product_bug": 0.010919049885300274
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9216973404499382,
+      "confidence": 0.9216973404499382
+    },
+    "visibleCrash": {
+      "noul": 0.010568333105470706,
+      "confidence": 0.9894316668945293
+    },
+    "severity": {
+      "score": 0.20570506135372413,
+      "confidence": 0.7619296272202066,
+      "probabilities": {
+        "0": 0.8680038226079969,
+        "1": 0.06975866382157399,
+        "2": 0.05076614317913703,
+        "3": 0.011471370391292023
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-086",
+    "index": 85,
+    "latencyMs": 782,
+    "inputTokens": 987,
+    "estimatedCostUsd": 0.00009870000000000001,
+    "rootCause": {
+      "choice": "test_data",
+      "confidence": 0.9847901145950468,
+      "probabilities": {
+        "product_bug": 0.0050889550884918,
+        "test_data": 0.9847901145950468,
+        "infra_flake": 0.006054705858249971,
+        "selector_drift": 0.004066224458211453
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.04176777359977999,
+      "confidence": 0.9582322264002201
+    },
+    "visibleCrash": {
+      "noul": 0.010398125236620804,
+      "confidence": 0.9896018747633791
+    },
+    "severity": {
+      "score": 0.6390664938810386,
+      "confidence": 0.672230839488311,
+      "probabilities": {
+        "0": 0.38466555943320524,
+        "1": 0.5955658033703822,
+        "2": 0.015805221078580928,
+        "3": 0.0039634161178315344
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-087",
+    "index": 86,
+    "latencyMs": 860,
+    "inputTokens": 992,
+    "estimatedCostUsd": 0.00009920000000000001,
+    "rootCause": {
+      "choice": "selector_drift",
+      "confidence": 0.9821018598031985,
+      "probabilities": {
+        "infra_flake": 0.006718432283005417,
+        "product_bug": 0.006086976274063348,
+        "selector_drift": 0.9821018598031985,
+        "test_data": 0.0050927316397327066
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.036407815813732265,
+      "confidence": 0.9635921841862678
+    },
+    "visibleCrash": {
+      "noul": 0.005663596082772418,
+      "confidence": 0.9943364039172277
+    },
+    "severity": {
+      "score": 1.0590978024710542,
+      "confidence": 0.8477934795509283,
+      "probabilities": {
+        "0": 0.06013858791298904,
+        "1": 0.853876826624151,
+        "2": 0.05273278054167657,
+        "3": 0.033251804921183396
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-088",
+    "index": 87,
+    "latencyMs": 639,
+    "inputTokens": 979,
+    "estimatedCostUsd": 0.00009790000000000001,
+    "rootCause": {
+      "choice": "product_bug",
+      "confidence": 0.9725402002529259,
+      "probabilities": {
+        "infra_flake": 0.00937959611920682,
+        "test_data": 0.012265448152222212,
+        "product_bug": 0.9725402002529259,
+        "selector_drift": 0.005814755475645223
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.01208370474113394,
+      "confidence": 0.9879162952588659
+    },
+    "visibleCrash": {
+      "noul": 0.9924017610525485,
+      "confidence": 0.9924017610525485
+    },
+    "severity": {
+      "score": 2.7916329994288627,
+      "confidence": 0.770447616539451,
+      "probabilities": {
+        "0": 0.004550476641132415,
+        "1": 0.025521102664755862,
+        "2": 0.14367336531822822,
+        "3": 0.8262550553758834
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-089",
+    "index": 88,
+    "latencyMs": 670,
+    "inputTokens": 986,
+    "estimatedCostUsd": 0.0000986,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9744191086808537,
+      "probabilities": {
+        "infra_flake": 0.9744191086808537,
+        "product_bug": 0.013595844198888875,
+        "selector_drift": 0.0055989446354131125,
+        "test_data": 0.006386102484844343
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.8960678403323803,
+      "confidence": 0.8960678403323803
+    },
+    "visibleCrash": {
+      "noul": 0.013016988209908981,
+      "confidence": 0.986983011790091
+    },
+    "severity": {
+      "score": 0.47431318148500634,
+      "confidence": 0.5404502953850516,
+      "probabilities": {
+        "0": 0.7266554924367128,
+        "1": 0.10852994057372164,
+        "2": 0.12866046005741197,
+        "3": 0.0361541069321536
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-090",
+    "index": 89,
+    "latencyMs": 657,
+    "inputTokens": 986,
+    "estimatedCostUsd": 0.0000986,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9754963790645853,
+      "probabilities": {
+        "infra_flake": 0.9754963790645853,
+        "product_bug": 0.013264347321857807,
+        "test_data": 0.005886153165868124,
+        "selector_drift": 0.005353120447688843
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9208188822906541,
+      "confidence": 0.9208188822906541
+    },
+    "visibleCrash": {
+      "noul": 0.014553277619185963,
+      "confidence": 0.9854467223808141
+    },
+    "severity": {
+      "score": 0.4605270094489654,
+      "confidence": 0.5504842982235061,
+      "probabilities": {
+        "0": 0.7320673259441718,
+        "1": 0.10844702084392042,
+        "2": 0.12637697103067827,
+        "3": 0.033108682181229476
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-091",
+    "index": 90,
+    "latencyMs": 649,
+    "inputTokens": 991,
+    "estimatedCostUsd": 0.0000991,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9772016098592087,
+      "probabilities": {
+        "infra_flake": 0.9772016098592087,
+        "product_bug": 0.010488351771079867,
+        "test_data": 0.007414522968742457,
+        "selector_drift": 0.004895515400968909
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.8848132828554146,
+      "confidence": 0.8848132828554146
+    },
+    "visibleCrash": {
+      "noul": 0.010255900256876557,
+      "confidence": 0.9897440997431235
+    },
+    "severity": {
+      "score": 0.20691983799930364,
+      "confidence": 0.7599274752682333,
+      "probabilities": {
+        "0": 0.8701649647987396,
+        "1": 0.0660447690263568,
+        "2": 0.050495729551763874,
+        "3": 0.013294536623139694
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-092",
+    "index": 91,
+    "latencyMs": 483,
+    "inputTokens": 959,
+    "estimatedCostUsd": 0.0000959,
+    "rootCause": {
+      "choice": "selector_drift",
+      "confidence": 0.985134719619679,
+      "probabilities": {
+        "infra_flake": 0.005576946331305544,
+        "selector_drift": 0.985134719619679,
+        "product_bug": 0.004961128152194555,
+        "test_data": 0.004327205896820842
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.03298532604188196,
+      "confidence": 0.967014673958118
+    },
+    "visibleCrash": {
+      "noul": 0.005919266151504459,
+      "confidence": 0.9940807338484955
+    },
+    "severity": {
+      "score": 1.051347313980613,
+      "confidence": 0.8952094974480093,
+      "probabilities": {
+        "0": 0.030819154996421287,
+        "1": 0.8995843698229954,
+        "2": 0.05702648138413229,
+        "3": 0.012569993796451042
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-093",
+    "index": 92,
+    "latencyMs": 524,
+    "inputTokens": 968,
+    "estimatedCostUsd": 0.00009680000000000001,
+    "rootCause": {
+      "choice": "product_bug",
+      "confidence": 0.9771576157004628,
+      "probabilities": {
+        "test_data": 0.008779916621402727,
+        "selector_drift": 0.004327084433246295,
+        "infra_flake": 0.009735383244888273,
+        "product_bug": 0.9771576157004628
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.012437527511146811,
+      "confidence": 0.9875624724888532
+    },
+    "visibleCrash": {
+      "noul": 0.9910574758909337,
+      "confidence": 0.9910574758909337
+    },
+    "severity": {
+      "score": 2.784189159959392,
+      "confidence": 0.7662881359233806,
+      "probabilities": {
+        "0": 0.007331243742908171,
+        "1": 0.013359166545794957,
+        "2": 0.16709877572029389,
+        "3": 0.812210813991003
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-094",
+    "index": 93,
+    "latencyMs": 493,
+    "inputTokens": 973,
+    "estimatedCostUsd": 0.00009730000000000001,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9870002045432288,
+      "probabilities": {
+        "selector_drift": 0.002954230803166806,
+        "infra_flake": 0.9870002045432288,
+        "product_bug": 0.006892940934530588,
+        "test_data": 0.003152623719073884
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9699144187026996,
+      "confidence": 0.9699144187026996
+    },
+    "visibleCrash": {
+      "noul": 0.06324148486940288,
+      "confidence": 0.9367585151305972
+    },
+    "severity": {
+      "score": 0.11580553411407699,
+      "confidence": 0.8570266423483515,
+      "probabilities": {
+        "0": 0.9259489976800848,
+        "1": 0.043025553099223346,
+        "2": 0.020296366647222237,
+        "3": 0.01072908257346972
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-095",
+    "index": 94,
+    "latencyMs": 513,
+    "inputTokens": 991,
+    "estimatedCostUsd": 0.0000991,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9755961149711682,
+      "probabilities": {
+        "selector_drift": 0.005426826471244941,
+        "test_data": 0.007914607439343961,
+        "product_bug": 0.011062451118242748,
+        "infra_flake": 0.9755961149711682
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.93476285936563,
+      "confidence": 0.93476285936563
+    },
+    "visibleCrash": {
+      "noul": 0.009720183303291269,
+      "confidence": 0.9902798166967086
+    },
+    "severity": {
+      "score": 0.20095229107892285,
+      "confidence": 0.7664205701605284,
+      "probabilities": {
+        "0": 0.8717719586028551,
+        "1": 0.06724332630351743,
+        "2": 0.049245180505476716,
+        "3": 0.011739534588150665
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-096",
+    "index": 95,
+    "latencyMs": 545,
+    "inputTokens": 961,
+    "estimatedCostUsd": 0.0000961,
+    "rootCause": {
+      "choice": "product_bug",
+      "confidence": 0.7711861811782456,
+      "probabilities": {
+        "infra_flake": 0.023812111431875116,
+        "test_data": 0.1891142332219704,
+        "selector_drift": 0.015887474167909,
+        "product_bug": 0.7711861811782456
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.019574056226668624,
+      "confidence": 0.9804259437733315
+    },
+    "visibleCrash": {
+      "noul": 0.015288942458427346,
+      "confidence": 0.9847110575415725
+    },
+    "severity": {
+      "score": 2.386758092077991,
+      "confidence": 0.5110757379693782,
+      "probabilities": {
+        "0": 0.012082351494053564,
+        "1": 0.18703568067721607,
+        "2": 0.20292349208541635,
+        "3": 0.597958475743314
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-097",
+    "index": 96,
+    "latencyMs": 744,
+    "inputTokens": 983,
+    "estimatedCostUsd": 0.0000983,
+    "rootCause": {
+      "choice": "test_data",
+      "confidence": 0.8484796121902315,
+      "probabilities": {
+        "test_data": 0.8484796121902315,
+        "product_bug": 0.12415976872049662,
+        "infra_flake": 0.014003973423347678,
+        "selector_drift": 0.013356645665924254
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.017274057601892216,
+      "confidence": 0.9827259423981077
+    },
+    "visibleCrash": {
+      "noul": 0.010539394246400232,
+      "confidence": 0.9894606057535996
+    },
+    "severity": {
+      "score": 1.5126356609580984,
+      "confidence": 0.4646902421701258,
+      "probabilities": {
+        "0": 0.09212951904080562,
+        "1": 0.5113259619014102,
+        "2": 0.188323858116664,
+        "3": 0.20822066094112007
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-098",
+    "index": 97,
+    "latencyMs": 630,
+    "inputTokens": 991,
+    "estimatedCostUsd": 0.0000991,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.976969677621911,
+      "probabilities": {
+        "product_bug": 0.010735001295657205,
+        "selector_drift": 0.005215680908525182,
+        "test_data": 0.007079640173906509,
+        "infra_flake": 0.976969677621911
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9134267824352337,
+      "confidence": 0.9134267824352337
+    },
+    "visibleCrash": {
+      "noul": 0.010666730785144435,
+      "confidence": 0.9893332692148555
+    },
+    "severity": {
+      "score": 0.19223842068864455,
+      "confidence": 0.7747364024168674,
+      "probabilities": {
+        "0": 0.8788446013140242,
+        "1": 0.06174660721457152,
+        "2": 0.04773456094013972,
+        "3": 0.011674230531264537
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-099",
+    "index": 98,
+    "latencyMs": 496,
+    "inputTokens": 991,
+    "estimatedCostUsd": 0.0000991,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9772056366607786,
+      "probabilities": {
+        "product_bug": 0.010324446833712322,
+        "test_data": 0.007245171012184216,
+        "selector_drift": 0.005224745493325047,
+        "infra_flake": 0.9772056366607786
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.9200419385708372,
+      "confidence": 0.9200419385708372
+    },
+    "visibleCrash": {
+      "noul": 0.01117443921171727,
+      "confidence": 0.9888255607882828
+    },
+    "severity": {
+      "score": 0.20247876517854804,
+      "confidence": 0.764548726564913,
+      "probabilities": {
+        "0": 0.8721332082433313,
+        "1": 0.06554787618697974,
+        "2": 0.05002585771749865,
+        "3": 0.012293057852190332
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  },
+  {
+    "id": "CI-100",
+    "index": 99,
+    "latencyMs": 442,
+    "inputTokens": 986,
+    "estimatedCostUsd": 0.0000986,
+    "rootCause": {
+      "choice": "infra_flake",
+      "confidence": 0.9739180643711374,
+      "probabilities": {
+        "infra_flake": 0.9739180643711374,
+        "product_bug": 0.013228340812538632,
+        "selector_drift": 0.006162342540063612,
+        "test_data": 0.006691252276260322
+      }
+    },
+    "safeToRetry": {
+      "noul": 0.8941163747088787,
+      "confidence": 0.8941163747088787
+    },
+    "visibleCrash": {
+      "noul": 0.013343566795725039,
+      "confidence": 0.9866564332042751
+    },
+    "severity": {
+      "score": 0.49430343906054103,
+      "confidence": 0.5337131648286921,
+      "probabilities": {
+        "0": 0.7074907814583276,
+        "1": 0.12332441194573461,
+        "2": 0.1365753926730069,
+        "3": 0.032609413922930874
+      },
+      "legend": {
+        "0": "No user impact: transient CI/staging infrastructure flake only.",
+        "1": "Low: test maintenance needed (selector drift or stale test fixture).",
+        "2": "Medium: non-blocking functional defect or degraded workflow.",
+        "3": "Critical: release-blocking application crash, 500 error, or checkout/billing failure."
+      }
+    },
+    "matchesGroundTruth": true
+  }
+]
